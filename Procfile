@@ -1,0 +1,1 @@
+web: javac LoanServer.java && java LoanServer
